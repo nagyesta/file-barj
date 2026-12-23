@@ -47,6 +47,7 @@ licensee {
     allowUrl("https://repository.jboss.org/licenses/apache-2.0.txt")
     allowUrl("https://www.bouncycastle.org/licence.html")
     allowUrl("https://opensource.org/license/mit")
+    allowUrl("http://www.apache.org/licenses/")
 }
 
 val copyLegalDocs = tasks.register<Copy>("copyLegalDocs") {
